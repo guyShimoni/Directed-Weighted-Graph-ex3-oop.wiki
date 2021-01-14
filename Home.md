@@ -12,4 +12,6 @@ Eventually the main goal of the project was to create a time complexity comparis
 Runtime Comparison:
 HP
 Processor 2.5 GHz Quad-Core Intel Core i5
-Memory 8.0 GB 2133 MHz 
+Memory 8.0 GB 2133 MHz
+
+![image](https://github.com/guyShimoni/Directed-Weighted-Graph-ex3-oop/blob/main/doc/Comparison-ex3-graph.png) 
